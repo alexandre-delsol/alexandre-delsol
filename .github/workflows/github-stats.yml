@@ -20,7 +20,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=alexandre-delsol&show_icons=true&theme=tokyonight
+          options: username=alexandre-delsol&show_icons=true&theme=tokyonight&hide_rank=true
           path: assets/github-stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
