@@ -67,13 +67,6 @@ Connect with me :
   <img src="./assets/github-streak.svg" width="70%" alt="GitHub Streak"/>
 </p>
 
-
----
-
-##  GitHub Achievements :
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=alexandre-delsol&title=-Repositories,-Followers,-Experience,-Stars,-Issues)](https://github.com/ryo-ma/github-profile-trophy)
-
 ---
 
 ##  Projects :
