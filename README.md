@@ -25,6 +25,14 @@ Connect with me :
 <img src="https://www.codewars.com/users/alexandre-delsol/badges/large" alt="Codewars Badge">
 </p>
 
+<p align="center">
+  <a href="https://www.codewars.com/users/alexandre-delsol">
+    <img src="./assets/codewars.svg"
+         alt="Codewars Statistics"
+         width="550">
+  </a>
+</p>
+
 ---
 
 ## Languages and Tools :
