@@ -58,11 +58,15 @@ Connect with me :
 
 ##  GitHub Stats :
 
-<p style="display:flex; justify-content:space-evenly; align-items:center;">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=alexandre-delsol&show_icons=true&theme=tokyonight" style="width:32%; height:160px;" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=alexandre-delsol&layout=donut&theme=tokyonight" style="width:32%; height:160px;" />
-  <img src="https://streak-stats.demolab.com?user=alexandre-delsol&theme=tokyonight" style="width:32%; height:160px;" />
+<p align="center">
+  <img src="./assets/github-stats.svg" width="49%" alt="GitHub Stats"/>
+  <img src="./assets/top-langs.svg" width="49%" alt="Top Languages"/>
 </p>
+
+<p align="center">
+  <img src="./assets/github-streak.svg" width="70%" alt="GitHub Streak"/>
+</p>
+
 
 ---
 
