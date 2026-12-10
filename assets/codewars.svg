@@ -1,7 +1,7 @@
 
   <svg xmlns="http://www.w3.org/2000/svg"
-       width="550" height="582"
-       viewBox="0 0 550 582">
+       width="550" height="392"
+       viewBox="0 0 550 392">
     <rect width="550" height="100%" rx="16"
       fill="#0d1117" stroke="#30363d"/>
 
@@ -49,7 +49,7 @@
         font-size="13" text-anchor="end">4 kyu</text>
     
 
-    <text x="520" y="398"
+    <text x="520" y="380"
       fill="#8b949e" font-size="10" text-anchor="end">
       Updated automatically with GitHub Actions
     </text>
