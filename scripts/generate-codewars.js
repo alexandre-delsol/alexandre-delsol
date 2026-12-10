@@ -1,4 +1,3 @@
-
 const fs = require("fs");
 
 const USERNAME = "alexandre-delsol";
@@ -17,6 +16,8 @@ async function generateCard() {
   const languages = Object.entries(user.ranks.languages || {})
     .sort((a, b) => b[1].score - a[1].score);
 
+  const visibleLanguages = languages.slice(0, 5);
+
   const escapeXml = (value) =>
     String(value).replace(/[&<>"']/g, (char) => ({
       "&": "&amp;",
@@ -26,8 +27,8 @@ async function generateCard() {
       "'": "&apos;"
     })[char]);
 
-  const languageRows = languages.slice(0, 5).map(([name, data], i) => {
-    const y = 330 + i * 48;
+  const languageRows = visibleLanguages.map(([name, data], i) => {
+    const y = 330 + i * 42;
     const label = escapeXml(name.toUpperCase());
     const rankName = escapeXml(data.name);
     const barWidth = Math.max(4, Math.min(300, data.score / 10));
@@ -44,10 +45,13 @@ async function generateCard() {
     `;
   }).join("");
 
+  // Hauteur calculée selon le nombre de langages affichés
+  const cardHeight = 350 + visibleLanguages.length * 42;
+
   const svg = `
   <svg xmlns="http://www.w3.org/2000/svg"
-       width="550" height="${390 + Math.max(0, 5 - languages.length) * 48}"
-       viewBox="0 0 550 ${390 + Math.max(0, 5 - languages.length) * 48}">
+       width="550" height="${cardHeight}"
+       viewBox="0 0 550 ${cardHeight}">
     <rect width="550" height="100%" rx="16"
       fill="#0d1117" stroke="#30363d"/>
 
@@ -86,7 +90,7 @@ async function generateCard() {
 
     ${languageRows}
 
-    <text x="520" y="${350 + Math.min(languages.length, 5) * 48}"
+    <text x="520" y="${cardHeight - 12}"
       fill="#8b949e" font-size="10" text-anchor="end">
       Updated automatically with GitHub Actions
     </text>
