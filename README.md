@@ -10,14 +10,19 @@
 
 ---
 
-<h2 align="left">Connect with me :</h3>
+Connect with me :
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alexandre_Delsol-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/alexandre-delsol/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-alexandre--delsol-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/alexandre-delsol/)
-[![Exercism](https://img.shields.io/badge/Exercism-alexandre--delsol-4B268F?style=for-the-badge&logo=exercism)](https://exercism.org/profiles/alexandre-delsol)
+![LinkedIn](https://img.shields.io/badge/LinkedIn-Alexandre_Delsol-blue?style=for-the-badge&logo=linkedin) 
+![LeetCode](https://img.shields.io/badge/LeetCode-alexandre--delsol-orange?style=for-the-badge&logo=leetcode) 
+![Exercism](https://img.shields.io/badge/Exercism-alexandre--delsol-4B268F?style=for-the-badge&logo=exercism) 
+![Codewars](https://img.shields.io/badge/Codewars-alexandre--delsol-B1361E?style=for-the-badge&logo=codewars&logoColor=white)
 
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/alexandre-delsol?theme=dark&font=Baloo&ext=contest" width="50%">
+<img src="https://leetcard.jacoblin.cool/alexandre-delsol?theme=dark&font=Baloo&ext=contest" width="50%">
+</p>
+
+<p align="center">
+<img src="https://www.codewars.com/users/alexandre-delsol/badges/large" alt="Codewars Badge">
 </p>
 
 ---
