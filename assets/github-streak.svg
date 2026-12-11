@@ -8,7 +8,7 @@
       font-size="17" font-weight="bold">GITHUB STREAK</text>
 
     <text x="25" y="85" fill="#c0caf5"
-      font-size="35" font-weight="bold">2</text>
+      font-size="35" font-weight="bold">3</text>
     <text x="25" y="108" fill="#a9b1d6"
       font-size="12">CURRENT STREAK (DAYS)</text>
 
@@ -24,7 +24,7 @@
       stroke="#414868"/>
 
     <text x="385" y="85" fill="#bb9af7"
-      font-size="25" font-weight="bold">626</text>
+      font-size="25" font-weight="bold">630</text>
     <text x="385" y="108" fill="#a9b1d6"
       font-size="12">CONTRIBUTIONS</text>
 
