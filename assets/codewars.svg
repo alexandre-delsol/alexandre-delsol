@@ -22,15 +22,15 @@
 
       <text x="300" y="145" fill="#8b949e" font-size="12">HONOR POINTS</text>
       <text x="300" y="180" fill="#f0f6fc"
-        font-size="27" font-weight="bold">574</text>
+        font-size="27" font-weight="bold">594</text>
 
       <text x="40" y="225" fill="#8b949e" font-size="12">COMPLETED KATAS</text>
       <text x="40" y="260" fill="#f0f6fc"
-        font-size="23" font-weight="bold">86</text>
+        font-size="23" font-weight="bold">90</text>
 
       <text x="300" y="225" fill="#8b949e" font-size="12">LEADERBOARD</text>
       <text x="300" y="260" fill="#f0f6fc"
-        font-size="23" font-weight="bold">#110,875</text>
+        font-size="23" font-weight="bold">#104,667</text>
     </g>
 
     <line x1="30" y1="285" x2="520" y2="285" stroke="#30363d"/>
@@ -43,7 +43,7 @@
         font-size="13" font-weight="600">TYPESCRIPT</text>
       <rect x="160" y="317" width="300" height="9"
         rx="4" fill="#30363d"/>
-      <rect x="160" y="317" width="68.3" height="9"
+      <rect x="160" y="317" width="73.1" height="9"
         rx="4" fill="#e53935"/>
       <text x="490" y="330" fill="#e6edf3"
         font-size="13" text-anchor="end">4 kyu</text>
